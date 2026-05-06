@@ -1,0 +1,67 @@
+{
+    "title": "Input schema of the Dropshipping Product Research Tool",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "searchKeywords": {
+            "title": "Search Keywords",
+            "type": "array",
+            "description": "List of product keywords to search for on AliExpress and CJDropshipping.",
+            "editor": "stringList",
+            "prefill": ["wireless earbuds", "phone case", "led strip lights"]
+        },
+        "sources": {
+            "title": "Sources to Scrape",
+            "type": "array",
+            "description": "Which platforms to scrape. Options: aliexpress, cjdropshipping",
+            "editor": "stringList",
+            "prefill": ["aliexpress", "cjdropshipping"]
+        },
+        "minOrders": {
+            "title": "Minimum Orders",
+            "type": "integer",
+            "description": "Minimum number of orders a product must have to be included in results.",
+            "default": 100
+        },
+        "minOrderReviewRatio": {
+            "title": "Minimum Order-to-Review Ratio",
+            "type": "number",
+            "description": "Minimum ratio of orders to reviews. Higher means more buyers relative to reviewers — a signal of organic demand. E.g. 10 means 10 orders per 1 review.",
+            "default": 10
+        },
+        "maxPrice": {
+            "title": "Maximum Product Price (USD)",
+            "type": "number",
+            "description": "Maximum product price in USD to filter results.",
+            "default": 50
+        },
+        "minPrice": {
+            "title": "Minimum Product Price (USD)",
+            "type": "number",
+            "description": "Minimum product price in USD to filter results.",
+            "default": 1
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of HTTP requests the crawler will make.",
+            "default": 200
+        },
+        "maxProductsPerKeyword": {
+            "title": "Max Products per Keyword",
+            "type": "integer",
+            "description": "Maximum number of products to collect per search keyword.",
+            "default": 50
+        },
+        "proxyConfiguration": {
+            "title": "Proxy Configuration",
+            "type": "object",
+            "description": "Proxy settings to avoid blocking. Recommended to use Apify Proxy.",
+            "editor": "proxy",
+            "prefill": {
+                "useApifyProxy": true
+            }
+        }
+    },
+    "required": ["searchKeywords"]
+}

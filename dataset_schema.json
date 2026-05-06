@@ -1,0 +1,97 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "All Products",
+            "transformation": {
+                "fields": ["title", "price", "orders", "reviews", "orderReviewRatio", "source", "url"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Product Title",
+                        "format": "text"
+                    },
+                    "price": {
+                        "label": "Price (USD)",
+                        "format": "number"
+                    },
+                    "orders": {
+                        "label": "Orders",
+                        "format": "number"
+                    },
+                    "reviews": {
+                        "label": "Reviews",
+                        "format": "number"
+                    },
+                    "orderReviewRatio": {
+                        "label": "Order/Review Ratio",
+                        "format": "number"
+                    },
+                    "source": {
+                        "label": "Source",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "Product URL",
+                        "format": "link"
+                    }
+                }
+            }
+        },
+        "highRatioProducts": {
+            "title": "Top Opportunity Products",
+            "transformation": {
+                "fields": ["title", "price", "orders", "reviews", "orderReviewRatio", "rating", "shippingInfo", "imageUrl", "source", "url"],
+                "desc": true
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Product Title",
+                        "format": "text"
+                    },
+                    "price": {
+                        "label": "Price (USD)",
+                        "format": "number"
+                    },
+                    "orders": {
+                        "label": "Total Orders",
+                        "format": "number"
+                    },
+                    "reviews": {
+                        "label": "Total Reviews",
+                        "format": "number"
+                    },
+                    "orderReviewRatio": {
+                        "label": "Order/Review Ratio ↑",
+                        "format": "number"
+                    },
+                    "rating": {
+                        "label": "Rating",
+                        "format": "number"
+                    },
+                    "shippingInfo": {
+                        "label": "Shipping",
+                        "format": "text"
+                    },
+                    "imageUrl": {
+                        "label": "Image",
+                        "format": "image"
+                    },
+                    "source": {
+                        "label": "Source",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "Product URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

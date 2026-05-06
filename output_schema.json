@@ -1,0 +1,16 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output schema of the Dropshipping Product Research Tool",
+    "properties": {
+        "overview": {
+            "type": "string",
+            "title": "Products Overview",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "highRatioProducts": {
+            "type": "string",
+            "title": "High Ratio Products",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=highRatioProducts"
+        }
+    }
+}
